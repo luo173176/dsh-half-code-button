@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Halve the code",
+    "description": "Adds a “Halve code” button to the composer toolbar; one click sends “代码删掉一半，但原来能干的事，一件都别弄坏。”",
+    "detail": "docs/DETAIL.md"
+  }
+}
